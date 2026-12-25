@@ -1,0 +1,16 @@
+{
+  "cli": { "version": ">= 5.0.0" },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": {
+        "API_URL": "https://oba-one-server.onrender.com",
+        "WS_URL": "https://oba-one-server.onrender.com"
+      }
+    },
+    "production": {
+      "android": { "buildType": "app-bundle" }
+    }
+  }
+}
